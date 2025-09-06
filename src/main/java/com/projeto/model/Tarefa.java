@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 import java.time.LocalDate;
 
 @Entity
-@Table(name = "tarefa") // garante que usa a tabela que criamos no MySQL
+@Table(name = "tarefa") 
 public class Tarefa {
 
     @Id
